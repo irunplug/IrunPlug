@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,65 +6,38 @@
 <meta name="theme-color" content="#12372A">
 <meta name="description" content="IRUNPLUG — Pretty & Plugged. Braids, locs, protective styles and beauty. Money Moves Only.">
 <title>IRUNPLUG | Pretty &amp; Plugged</title>
+<link rel="icon" type="image/png" sizes="32x32" href="logo.png">
 <style>
-/* IRUNPLUG FRESH START */
-.fresh-start{
-  background:#000000;
-  border-top:2px solid #D4AF37;
-  text-align:center;}
-.fresh-start-box{background:linear-gradient(145deg,#12372A,#171717);
-  border:1px solid #D4AF37;
-  border-radius:12px;
-  padding:25px;
-  margin:20px 0;
-  box-shadow:0 0 20px #D4AF3720;}
-.fresh-start h2{
-  color:#D4AF37;}
-.fresh-start h3{
-  color:#D8C29D;
-  margin-bottom:10px;}
-.fresh-start p{
-  color:#f7eedf;
-  line-height:1.8;}
-.fresh-start .fresh-highlight{
-  color:#7DAD72;
-  font-weight:bold;}
-.fresh-start .fresh-button{
-  display:inline-block;
-  padding:13px 22px;
-  margin-top:15px; background:linear-gradient(135deg,#D8C29D,#D4AF37);
-  color:#171717;
-  text-decoration:none;
-  font-weight:bold;
-  border-radius:5px;}
-.fresh-start .fresh-list{color:#f7eedf;
-  text-align:left;
-  line-height:2;}
-@media(max-width:470px){
-  .fresh-start-box{
-    padding:18px;
-  }
+:root{
+  --forest:#12372A;
+  --money:#7DAD72;
+  --champagne:#D8C29D;
+  --black:#171717;
+  --gold:#D4AF37;
 }
-
-:root{--forest:#12372A;--money:#7DAD72;--champagne:#D8C29D;--black:#171717;--gold:#D4AF37}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:85px}
 body{margin:0;background:#000000;color:#f7eedf;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-}
 a{color:inherit}
+
+/* HEADER & NAV */
 header{position:sticky;top:0;z-index:10;background:#000000;border-bottom:2px solid var(--gold);box-shadow:0 5px 25px #0007}
-.navwrap{max-width:1100px;margin:auto;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:16px}
-.brand{text-decoration:none;text-align:left;line-height:1}
-.logo-image{display:block;width:240px;max-width:75vw;height:auto;object-fit:contain;margin:auto}
-.logo{display:block;color:var(--champagne);font-weight:1000;font-size:clamp(25px,5vw,35px);letter-spacing:4px;text-shadow:2px 2px #604b17}
-.tagline{display:block;color:var(--money);font-size:10px;letter-spacing:4px;margin-top:8px;font-weight:bold}
-nav{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px}
+.navwrap{max-width:1100px;margin:auto;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{text-decoration:none;display:flex;align-items:center}
+.logo-image{display:block;max-height:55px;width:auto;max-width:200px;object-fit:contain}
+nav{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:16px}
 nav a{text-decoration:none;font-size:12px;font-weight:bold;color:var(--money);letter-spacing:1px;transition:color .2s,text-shadow .2s}
 nav a:hover{color:var(--gold);text-shadow:0 0 10px #D4AF3788}
 nav a:not(.navbook)::after{content:" ✦";color:var(--gold);font-size:9px}
-.navbook,.button{display:inline-block;text-align:center;padding:13px 19px;background:linear-gradient(135deg,#f4df9b,var(--gold));border:1px solid #ffedac;border-radius:5px;color:#171717;text-decoration:none;font-weight:900;font-size:12px;letter-spacing:1px;box-shadow:0 6px 20px #0004}
-.navbook{background:linear-gradient(135deg,var(--forest),#1c563a);border:1px solid var(--gold);color:var(--champagne);box-shadow:0 0 12px #D4AF3730}
-.hero{position:relative;overflow:hidden;text-align:center;min-height:530px;padding:90px 20px 75px;background:radial-gradient(ellipse at 50% 0%,#28563d 0%,#12372A 37%,#171717 83%)}
+
+/* BUTTONS */
+.navbook,.button{display:inline-block;text-align:center;padding:13px 19px;background:linear-gradient(135deg,#f4df9b,var(--gold));border:1px solid #ffedac;border-radius:5px;color:#171717;text-decoration:none;font-weight:900;font-size:12px;letter-spacing:1px;box-shadow:0 6px 20px #0004;transition:transform .15s,box-shadow .15s}
+.navbook:hover,.button:hover{transform:translateY(-1px);box-shadow:0 8px 22px #D4AF3744}
+.navbook{background:linear-gradient(135deg,var(--forest),#1c563a);border:1px solid var(--gold);color:var(--champagne);box-shadow:0 0 12px #D4AF3730;padding:10px 16px}
+.button.secondary{background:transparent;color:var(--champagne);border:1px solid var(--gold);box-shadow:none}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;text-align:center;min-height:520px;padding:85px 20px 75px;background:radial-gradient(ellipse at 50% 0%,#28563d 0%,#12372A 37%,#171717 83%)}
 .hero:before,.hero:after{position:absolute;color:#D4AF3766;font-size:75px;content:"✧";pointer-events:none}
 .hero:before{top:35px;left:8%;transform:rotate(-15deg)}
 .hero:after{bottom:35px;right:8%;font-size:58px}
@@ -75,201 +47,242 @@ h1{font-size:clamp(43px,9vw,82px);line-height:1;margin:25px 0 18px;font-weight:1
 h1 span{display:block;color:var(--gold);text-shadow:2px 3px #5a4210,0 0 30px #D4AF3733}
 .hero p{max-width:570px;margin:0 auto;color:#e6ddcd;font-size:16px;line-height:1.9}
 .actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:27px}
-.button.secondary{background:transparent;color:var(--champagne);border:1px solid var(--gold);box-shadow:none}
 .sparkles{color:var(--gold);letter-spacing:10px;margin-top:27px}
 .ticker{background:var(--gold);color:#171717;text-align:center;padding:10px 8px;font-size:11px;font-weight:1000;letter-spacing:2px}
+
+/* SHARED SECTIONS */
 section{padding:68px 18px}
 .inner{max-width:1080px;margin:auto}
 .kicker{text-align:center;color:var(--money);font-size:11px;font-weight:bold;letter-spacing:4px}
 h2{text-align:center;margin:10px 0 12px;color:var(--champagne);font-size:clamp(28px,5vw,43px);line-height:1.15}
 .intro{text-align:center;max-width:650px;margin:0 auto 30px;color:#c8c1b4;line-height:1.8}
+
+/* SERVICES */
 .services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
 .service{position:relative;overflow:hidden;border:1px solid #88712d;border-radius:10px;padding:24px 20px;background:linear-gradient(145deg,#194331,#20221e 85%);box-shadow:0 10px 25px #0003}
 .service:after{content:"✧";position:absolute;right:14px;top:8px;color:#D4AF3777;font-size:27px}
 .number{color:var(--gold);font-size:10px;font-weight:bold;letter-spacing:2px}
 .service h3{margin:12px 0 7px;color:var(--champagne);font-size:18px}
 .service p{margin:0;color:#ddd8cb;font-size:13px;line-height:1.8}
+
+/* BOOKING */
 .booking{background:linear-gradient(135deg,#12372A,#1c241d);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);text-align:center}
 .deposit{max-width:700px;margin:25px auto;padding:22px 18px;border:1px solid var(--gold);border-radius:9px;background:#17171788}
 .deposit strong{display:block;color:var(--gold);font-size:clamp(23px,5vw,32px);letter-spacing:1px}
 .deposit p{margin:8px 0 0;color:#e1d8c8;font-size:14px;line-height:1.8}
 .booking-note{max-width:650px;margin:18px auto;color:#d6d0c4;font-size:14px;line-height:1.8}
+
+/* THE VIBE */
 .vibe{background:#191a17}
 .vibe-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;max-width:950px;margin:auto}
-.vibe h2{text-align:left}
+.vibe .kicker,.vibe h2{text-align:left}
 .vibe p{color:#d4cbbb;line-height:1.9}
 .vibe-card{border:1px solid var(--gold);border-radius:12px;padding:28px;background:linear-gradient(145deg,#12372A,#24231b);box-shadow:10px 10px 0 #D4AF3718}
 .vibe-card .star{color:var(--gold);font-size:35px}
 .vibe-card p{font-size:20px;color:var(--champagne);font-weight:bold}
 .vibe-card small{color:var(--money);letter-spacing:2px;font-weight:bold}
-.contact{text-align:center}
+
+/* FRESH START */
+.fresh-start{background:#000000;border-top:2px solid var(--gold);text-align:center}
+.fresh-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:30px 0}
+.fresh-start-box{background:linear-gradient(145deg,#12372A,#171717);border:1px solid var(--gold);border-radius:12px;padding:26px 22px;box-shadow:0 0 20px #D4AF3720;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.fresh-start h2{color:var(--gold)}
+.fresh-start h3{color:var(--champagne);margin:0 0 12px;letter-spacing:1px}
+.fresh-start p{color:#f7eedf;line-height:1.8;margin:0 0 12px}
+.fresh-start .fresh-highlight{color:var(--money);font-weight:bold;letter-spacing:1px}
+.fresh-start .fresh-list{color:#f7eedf;text-align:left;line-height:1.9;max-width:340px;margin:10px auto 0;padding-left:20px}
+.fresh-start .button{margin:8px 0 12px}
+
+/* CONTACT & FOOTER */
+.contact{text-align:center;border-top:1px solid #332a12}
 .contact p{color:#d6cdbd;line-height:1.9}
-.contact a{color:var(--money)}
+.contact a:not(.button){color:var(--money);font-weight:bold}
 footer{padding:28px 15px;text-align:center;background:#10110f;border-top:1px solid #665321;color:#aaa;font-size:12px}
 footer strong{color:var(--champagne);letter-spacing:3px}
-@media(max-width:760px){.navwrap{flex-direction:column;gap:13px}.brand{text-align:center}nav{gap:14px}.services{grid-template-columns:repeat(2,minmax(0,1fr))}.vibe-grid{grid-template-columns:1fr}.vibe h2{text-align:center}.hero{padding-top:75px}}
-@media(max-width:470px){section{padding:52px 15px}.services{grid-template-columns:1fr}.hero p{font-size:14px}.hero:before{left:3%;font-size:50px}.hero:after{right:3%;font-size:42px}.service{padding:22px}}
+
+/* RESPONSIVE */
+@media(max-width:760px){
+  html{scroll-padding-top:125px}
+  .navwrap{flex-direction:column;gap:10px;padding:10px 15px}
+  .logo-image{max-height:46px}
+  nav{gap:10px 14px}
+  .services,.fresh-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .vibe-grid{grid-template-columns:1fr}
+  .vibe .kicker,.vibe h2{text-align:center}
+  .hero{padding-top:65px}
+}
+@media(max-width:540px){
+  section{padding:52px 15px}
+  .services,.fresh-grid{grid-template-columns:1fr}
+  .hero p{font-size:14px}
+  .hero:before{left:3%;font-size:50px}
+  .hero:after{right:3%;font-size:42px}
+  .service,.fresh-start-box{padding:20px}
+}
 </style>
-<link rel="icon" type="image/png" sizes="32x32" href="logo.png">
 </head>
 <body>
 <header>
-<div class="navwrap">
-<a class="brand" href="index.html">
-  <img src="irunplug-logo.jpg"
-       alt="IRUNPLUG — Pretty &amp; Plugged"
-       class="logo-image">
-</a>
-<nav aria-label="Main navigation">
-<a href="#home">HOME</a>
-<a href="#services">SERVICES</a>
-<a href="#about">THE VIBE</a>
-<a href="#fresh-start">FRESH START</a>
-<a href="#contact">CONTACT</a>
-<a class="navbook" href="booking.html">BOOK NOW ✦</a>
-</nav>
-</div>
+  <div class="navwrap">
+    <a class="brand" href="index.html">
+      <img src="irunplug-logo.jpg" alt="IRUNPLUG — Pretty &amp; Plugged" class="logo-image">
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#home">HOME</a>
+      <a href="#services">SERVICES</a>
+      <a href="#about">THE VIBE</a>
+      <a href="#fresh-start">FRESH START</a>
+      <a href="#contact">CONTACT</a>
+      <a class="navbook" href="booking.html">BOOK NOW ✦</a>
+    </nav>
+  </div>
 </header>
+
 <main>
-<section class="hero" id="home">
-<div class="hero-inner">
-<div class="eyebrow">BEAUTY • BUSINESS • MONEY MOVES</div>
-<h1>STAY PRETTY.<span>STAY PLUGGED.</span></h1>
-<p>Fresh styles. Clean parts. Main-character energy. Come with your vision and leave with a look that speaks before you do.</p>
-<div class="actions">
-<a class="button" href="booking.html">BOOK YOUR LOOK ✦</a>
-<a class="button secondary" href="#services">EXPLORE THE MENU</a>
-</div>
-<div class="sparkles">✧ ◆ ✦ ◆ ✧</div>
-</div>
-</section>
-<div class="ticker">✦ PRETTY &amp; PLUGGED ✦ MONEY MOVES ONLY ✦ YOUR BEAUTY, YOUR CROWN, YOUR RULES ✦</div>
-<section id="services">
-<div class="inner">
-<div class="kicker">THE BEAUTY MENU</div>
-<h2>YOUR NEXT LOOK STARTS HERE</h2>
-<p class="intro">Luxury looks. Neat parts. Pretty &amp; plugged energy. Choose your service and request your appointment.</p>
-<div class="services">
-<article class="service"><div class="number">01 / BRAIDS</div><h3>Knotless &amp; Box Braids</h3><p>From jumbo to small, choose a braid size and length that fits your look.</p></article>
-<article class="service"><div class="number">02 / BOHO</div><h3>Boho Braids</h3><p>Soft, flowing braids for an effortless glam look.</p></article>
-<article class="service"><div class="number">03 / LOC CARE</div><h3>Loc Retwists</h3><p>Fresh parts and maintenance to keep your locs looking neat.</p></article>
-<article class="service"><div class="number">04 / LOC JOURNEY</div><h3>Starter Locs &amp; Wicks</h3><p>Start your loc journey or maintain your signature style.</p></article>
-<article class="service"><div class="number">05 / PROTECTIVE</div><h3>Cornrows &amp; Twists</h3><p>Classic styles, creative designs and protective looks.</p></article>
-<article class="service"><div class="number">06 / INSTALLS</div><h3>Sew-ins &amp; Quick Weaves</h3><p>Switch up your look with a sew-in or quick weave.</p></article>
-<article class="service"><div class="number">07 / WIG GLAM</div><h3>Wig Installs</h3><p>A polished install for your next soft-glam or bold moment.</p></article>
-<article class="service"><div class="number">08 / LITTLE CROWNS</div><h3>Kids' Hairstyles</h3><p>Age-appropriate styles for your little ones.</p></article>
-<article class="service"><div class="number">09 / CUSTOM LOOKS</div><h3>Other Hair Services</h3><p>Have a style in mind? Include the details in your booking request.</p></article>
-</div>
-</div>
-</section>
-<section class="booking" id="booking">
-<div class="inner">
-<div class="kicker">YOUR NEXT APPOINTMENT</div>
-<h2>LET'S GET YOU BOOKED</h2>
-<p class="intro">Ready for your next look? Send your appointment request and let's get the details together.</p>
-<div class="deposit"><strong>✦ $20 DEPOSIT REQUIRED ✦</strong><p>A $20 deposit is required to secure your appointment. Your remaining service balance is separate.</p></div>
-<p class="booking-note">Please arrive with your hair washed and blow-dried unless instructed otherwise. Your appointment location will be provided after booking arrangements are confirmed.</p>
-<a class="button" href="booking.html">GO TO BOOKING PAGE ✦</a>
-</div>
-</section>
-<section class="vibe" id="about">
-<div class="vibe-grid">
-<div><div class="kicker">THE IRUNPLUG EXPERIENCE</div><h2>GOOD HAIR.<br>BIG ENERGY.</h2><p>IRUNPLUG is where beauty meets confidence. Whether it's braids, loc care or a whole new look, your crown deserves attention.</p><p>Come with your vision. Let's get you plugged in.</p><a class="button" href="booking.html">LET'S GET TO IT</a></div>
-<div class="vibe-card"><div class="star">✦ ✧ ✦</div><p>Your beauty. Your crown. Your rules. The look is personal — the confidence is priceless.</p><small>IRUNPLUG · PRETTY &amp; PLUGGED</small></div>
-</div>
-</section>
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="eyebrow">BEAUTY • BUSINESS • MONEY MOVES</div>
+      <h1>STAY PRETTY.<span>STAY PLUGGED.</span></h1>
+      <p>Fresh styles. Clean parts. Main-character energy. Come with your vision and leave with a look that speaks before you do.</p>
+      <div class="actions">
+        <a class="button" href="booking.html">BOOK YOUR LOOK ✦</a>
+        <a class="button secondary" href="#services">EXPLORE THE MENU</a>
+      </div>
+      <div class="sparkles" aria-hidden="true">✧ ◆ ✦ ◆ ✧</div>
+    </div>
+  </section>
 
-<section class="fresh-start" id="fresh-start">
-  <div class="inner">
-    <div class="kicker">IRUNPLUG GIVES BACK</div>
-    <h2>FRESH START ✦</h2>
+  <div class="ticker">✦ PRETTY &amp; PLUGGED ✦ MONEY MOVES ONLY ✦ YOUR BEAUTY, YOUR CROWN, YOUR RULES ✦</div>
 
-    <p class="fresh-highlight">
-      HAIR • HOPE • OPPORTUNITY
-    </p>
-<p>
-  Fresh Start is an IRUNPLUG community initiative
-  dedicated to uplifting individuals experiencing
-  hardship and seeking a fresh start. Through hair
-  care, encouragement, and community support, we
-  aim to restore confidence, inspire hope, and help
-  individuals take their next step toward a brighter
-  future.
-</p>
-    <div class="fresh-start-box">
-      <h3>OUR MISSION</h3>
+  <section id="services">
+    <div class="inner">
+      <div class="kicker">THE BEAUTY MENU</div>
+      <h2>YOUR NEXT LOOK STARTS HERE</h2>
+      <p class="intro">Luxury looks. Neat parts. Pretty &amp; plugged energy. Choose your service and request your appointment.</p>
+      <div class="services">
+        <article class="service"><div class="number">01 / BRAIDS</div><h3>Knotless &amp; Box Braids</h3><p>From jumbo to small, choose a braid size and length that fits your look.</p></article>
+        <article class="service"><div class="number">02 / BOHO</div><h3>Boho Braids</h3><p>Soft, flowing braids for an effortless glam look.</p></article>
+        <article class="service"><div class="number">03 / LOC CARE</div><h3>Loc Retwists</h3><p>Fresh parts and maintenance to keep your locs looking neat.</p></article>
+        <article class="service"><div class="number">04 / LOC JOURNEY</div><h3>Starter Locs &amp; Wicks</h3><p>Start your loc journey or maintain your signature style.</p></article>
+        <article class="service"><div class="number">05 / PROTECTIVE</div><h3>Cornrows &amp; Twists</h3><p>Classic styles, creative designs and protective looks.</p></article>
+        <article class="service"><div class="number">06 / INSTALLS</div><h3>Sew-ins &amp; Quick Weaves</h3><p>Switch up your look with a sew-in or quick weave.</p></article>
+        <article class="service"><div class="number">07 / WIG GLAM</div><h3>Wig Installs</h3><p>A polished install for your next soft-glam or bold moment.</p></article>
+        <article class="service"><div class="number">08 / LITTLE CROWNS</div><h3>Kids' Hairstyles</h3><p>Age-appropriate styles for your little ones.</p></article>
+        <article class="service"><div class="number">09 / CUSTOM LOOKS</div><h3>Other Hair Services</h3><p>Have a style in mind? Include the details in your booking request.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="booking" id="booking">
+    <div class="inner">
+      <div class="kicker">YOUR NEXT APPOINTMENT</div>
+      <h2>LET'S GET YOU BOOKED</h2>
+      <p class="intro">Ready for your next look? Send your appointment request and let's get the details together.</p>
+      <div class="deposit">
+        <strong>✦ $20 DEPOSIT REQUIRED ✦</strong>
+        <p>A $20 deposit is required to secure your appointment. Your remaining service balance is separate.</p>
+      </div>
+      <p class="booking-note">Please arrive with your hair washed and blow-dried unless instructed otherwise. Your appointment location will be provided after booking arrangements are confirmed.</p>
+      <a class="button" href="booking.html">GO TO BOOKING PAGE ✦</a>
+    </div>
+  </section>
+
+  <section class="vibe" id="about">
+    <div class="vibe-grid">
+      <div>
+        <div class="kicker">THE IRUNPLUG EXPERIENCE</div>
+        <h2>GOOD HAIR.<br>BIG ENERGY.</h2>
+        <p>IRUNPLUG is where beauty meets confidence. Whether it's braids, loc care or a whole new look, your crown deserves attention.</p>
+        <p>Come with your vision. Let's get you plugged in.</p>
+        <a class="button" href="booking.html">LET'S GET TO IT</a>
+      </div>
+      <div class="vibe-card">
+        <div class="star" aria-hidden="true">✦ ✧ ✦</div>
+        <p>Your beauty. Your crown. Your rules. The look is personal — the confidence is priceless.</p>
+        <small>IRUNPLUG · PRETTY &amp; PLUGGED</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="fresh-start" id="fresh-start">
+    <div class="inner">
+      <div class="kicker">IRUNPLUG GIVES BACK</div>
+      <h2>FRESH START ✦</h2>
+      <p class="fresh-highlight">HAIR • HOPE • OPPORTUNITY</p>
+      <p class="intro">
+        Fresh Start is an IRUNPLUG community initiative dedicated to uplifting individuals experiencing hardship and seeking a fresh start. Through hair care, encouragement, and community support, we aim to restore confidence, inspire hope, and help individuals take their next step toward a brighter future.
+      </p>
+
+      <div class="fresh-grid">
+        <div class="fresh-start-box">
+          <h3>OUR MISSION</h3>
+          <p>
+            We believe everyone deserves to feel beautiful, confident, and valued. Through hair services, encouragement, and community support, we aim to uplift people and help them take their next step.
+          </p>
+        </div>
+
+        <div class="fresh-start-box">
+          <h3>WHAT FRESH START OFFERS</h3>
+          <ul class="fresh-list">
+            <li>Community hair care services</li>
+            <li>Confidence and self-care support</li>
+            <li>Encouragement for job readiness</li>
+            <li>A welcoming, judgment-free environment</li>
+            <li>Community donations and resources</li>
+          </ul>
+        </div>
+
+        <div class="fresh-start-box">
+          <h3>HOW TO SIGN UP</h3>
+          <p>
+            Sign-ups will be held in person at designated locations and times. Service dates, locations, and registration details will be announced.
+          </p>
+          <p class="fresh-highlight">
+            Stay tuned for upcoming Fresh Start service days!
+          </p>
+        </div>
+
+        <div class="fresh-start-box">
+          <h3>DONATE &amp; MAKE A DIFFERENCE</h3>
+          <p>We welcome donations of:</p>
+          <a class="button" href="fresh-start-donation-wishlist.pdf" target="_blank" rel="noopener noreferrer">
+            VIEW DONATION WISHLIST ✦
+          </a>
+          <ul class="fresh-list">
+            <li>Hair care products</li>
+            <li>Combs, brushes, and styling tools</li>
+            <li>Hair extensions and wigs</li>
+            <li>Hygiene products</li>
+            <li>Towels and hair accessories</li>
+            <li>Clothing and non-perishable food</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="fresh-highlight">IRUNPLUG: FRESH START</h3>
+      <p>Helping our community one crown at a time. ✦</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="inner">
+      <div class="kicker">NEED HELP?</div>
+      <h2>LET'S TALK DETAILS</h2>
+      <p>Questions before booking?</p>
       <p>
-        We believe everyone deserves to feel beautiful,
-        confident, and valued. Through hair services,
-        encouragement, and community support, we aim
-        to uplift people and help them take their next step.
+        Email: <a href="mailto:irunplug@gmail.com">irunplug@gmail.com</a><br>
+        Call or text: <a href="tel:8647313727">864-731-3727</a>
       </p>
+      <a class="button" href="booking.html">BOOK AN APPOINTMENT</a>
     </div>
-
-    <div class="fresh-start-box">
-      <h3>WHAT FRESH START OFFERS</h3>
-      <ul class="fresh-list">
-        <li>Community hair care services</li>
-        <li>Confidence and self-care support</li>
-        <li>Encouragement for job readiness</li>
-        <li>A welcoming, judgment-free environment</li>
-        <li>Community donations and resources</li>
-      </ul>
-    </div>
-
-    <div class="fresh-start-box">
-      <h3>HOW TO SIGN UP</h3>
-      <p>
-        Sign-ups will be held in person at designated
-        locations and times. Service dates, locations,
-        and registration details will be announced.
-      </p>
-      <p class="fresh-highlight">
-        Stay tuned for upcoming Fresh Start service days!
-      </p>
-    </div>
-
-    <div class="fresh-start-box">
-      <h3>DONATE &amp; MAKE A DIFFERENCE</h3>
-      <p>We welcome donations of:</p>
-<a class="button" href="fresh-start-donation-wishlist.pdf" target="_blank">
-  VIEW DONATION WISHLIST ✦
-</a>
-      <ul class="fresh-list">
-        <li>Hair care products</li>
-        <li>Combs, brushes, and styling tools</li>
-        <li>Hair extensions and wigs</li>
-        <li>Hygiene products</li>
-        <li>Towels and hair accessories</li>
-        <li>Clothing and non-perishable food</li>
-      </ul>
-    </div>
-
-    <h3 class="fresh-highlight">
-      IRUNPLUG: FRESH START
-    </h3>
-
-    <p>
-      Helping our community one crown at a time. ✦
-    </p>
-
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="inner">
-    <div class="kicker">NEED HELP?</div>
-    <h2>LET'S TALK DETAILS</h2>
-    <p>Questions before booking?</p>
-    <p>
-      Email: <a href="mailto:irunplug@gmail.com">irunplug@gmail.com</a><br>
-      Call or text: <a href="tel:8647313727">864-731-3727</a>
-    </p>
-    <a class="button" href="booking.html">BOOK AN APPOINTMENT</a>
-  </div>
-</section>
+  </section>
 </main>
-<footer><strong>IRUNPLUG · PRETTY &amp; PLUGGED</strong><p>Money Moves Only. ✦</p><p>&copy; <span id="year">2026</span> IRUNPLUG. All rights reserved.</p></footer>
+
+<footer>
+  <strong>IRUNPLUG · PRETTY &amp; PLUGGED</strong>
+  <p>Money Moves Only. ✦</p>
+  <p>&copy; <span id="year">2026</span> IRUNPLUG. All rights reserved.</p>
+</footer>
 <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
 </body>
 </html>
